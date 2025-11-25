@@ -1,0 +1,161 @@
+\documentclass[12pt]{article} % Tamaño de letra del artículo
+\usepackage[utf8]{inputenc} % Para reconocer caracteres especiales y tildes
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amssymb} % Para símbolos matemáticos
+\usepackage{geometry} % Para personalizar los márgenes
+\usepackage{hyperref} % Para crear hipervínculos para citas y la bibliografía
+\usepackage{booktabs} % Para crear tablas
+\usepackage{framed}
+\usepackage{caption}
+\usepackage{enumitem} % Para escribir numeración de ítems
+\captionsetup[table]{font=footnotesize}
+\geometry{margin=1in}
+\usepackage{amsthm}
+\usepackage{setspace}
+\begin{document}
+	\onehalfspacing
+	\setlength{\parskip}{0.25cm} % Para agregar espacio entre párrafos, parecido a lo que se hace en word
+	\setlength{\parindent}{0pt} % Quita sangría de todo el documento
+	\begin{center}
+		\textsc{\large Plan de Trabajo de TIF}
+		
+		\textsc{\large Licenciatura en Matemática (UNLu)}
+		\section*{Estudio de factores ambientales, condiciones de equilibrio y efectos de la actividad humana, que influyen en la densidad de la población de ballenas en el Golfo San Matías}
+		\medskip		
+		
+		\vspace{0.5cm}
+		
+		\textbf{Nombre del Estudiante}\\
+		
+	\end{center}
+	
+	\vspace{2cm}
+	
+	\subsection*{Resumen}
+	
+	El presente proyecto tiene como propósito estudiar la dinámica poblacional de ballenas en el Golfo San Matías. Se busca proponer modelos matemáticos, utilizando sistemas dinámicos discretos o continuos, en el marco de Mooney y Swift, que permitan analizar la densidad poblacional, las condiciones de equilibrio y la influencia de factores externos. \cite{Murray, Mooney}
+	
+	El trabajo integrarán conceptos de modelado ecológico y biológico, considerando tanto la estocasticidad ambiental (variaciones aleatorias) como los efectos de la actividad humana (como la caza o las políticas de conservación). La metodología incluirá la formulación de ecuaciones que describan la tasa de cambio de la población, y el análisis de la estabilidad de los puntos de equilibrio, siguiendo los enfoques de Murray y Mooney.
+	
+	Para calcular y validar el modelo, se utilizará una serie histórica de datos empíricos, obtenidos de avistajes y vuelos censales de la población de ballenas en el Golfo. Este enfoque se complementará con la revisión de estudios de poblaciones de mamíferos marinos en la región, como la dinámica de establecimiento de colonias de elefantes marinos en Península Valdés \cite{Ferrarietal}, con el objetivo de seleccionar parámetros demográficos realistas y situar el modelo en el contexto biológico patagónico. 
+	
+	
+	\subsection*{Marco Teórico y Antecedentes}
+	
+	La modelización matemática es una herramienta clave, que permite conectar las ideas abstractas de las matemáticas con los fenómenos complejos que observamos en el mundo real. Su propósito es representar un sistema; en este caso es la dinámica poblacional; para estudiarlo con mayor detalle.
+	
+	Modelar significa identificar y simplificar los elementos esenciales de un sistema, de modo que se lo pueda representar de forma clara y manejable. Este proceso ayuda a comprender las relaciones más importantes entre las variables y cómo interactúan. Si bien todo modelo es una simplificación de la realidad, un buen modelo debe ser capaz de reproducir y explicar los patrones que observamos en la naturaleza.
+	
+	Este proyecto se basa en la teoría de los sistemas dinámicos y en la biología matemática, disciplinas que ofrecen las herramientas necesarias para analizar el crecimiento, la estabilidad y la respuesta de las poblaciones biológicas frente a  distintos factores ambientales y humanos. Esta teoría es una herramienta fundamental para entender cómo evolucionan distintos fenómenos a lo largo del tiempo. En el ámbito de la biología, permite describir y analizar la dinámica de una población, observando cómo cambian sus individuos y qué factores limitan su crecimiento.
+	
+	Se estudiarán dos factores principales. Por un lado, los modelos determinísticos continuos, que utilizan ecuaciones diferenciales ordinarias para representar cambios que ocurren de manera continua. Se parte de ideas sencillas, como es el crecimiento exponencial de Malthus, y luego se pasa al modelo logístico, que resulta especialmente importante para introducir la capacidad de carga ($K$). Este modelo sirve como fundamento para estudiar el comportamiento cualitativo de las poblaciones, mediante el análisis de Ecuaciones Diferenciales Ordinarias (EDOs). Sin embargo, en muchos casos, los procesos biológicos no ocurren de manera continua. Cuando los cambios en la población se dan en intervalos de tiempo definidos, es más apropiado trabajar con sistemas dinámicos discretos.
+	
+	Por otro lado, los modelos discretos o de recurrencia, basados en ecuaciones en diferencias, que se utilizan para analizar procesos que avanzan por etapas, como los ciclos reproductivos anuales de las ballenas.
+	
+	En el capítulo 2, Murray plantea precisamente estos modelos, incluyendo la versión discreta del modelo logístico. Además, los sistemas discretos tienen aplicaciones prácticas importantes, como en la gestión de recursos renovables. Un ejemplo clásico es el modelo de reclutamiento retardado de ballenas barbadas propuesto por Clark (1976a), citado por Murray, que emplea una ecuación en diferencias, para relacionar la población futura ($N_{t-1}$) con factores como la fecundidad y la supervivencia.
+	
+	El análisis de este trabajo se centrará en encontrar los puntos de equilibrio y evaluar su estabilidad, siguiendo los aportes de la biología matemática desarrollada por Murray y el enfoque de modelización propuesto por Mooney y Swift. Se busca comprender y predecir cómo evoluciona la población de ballenas en el Golfo San Matías. Esta población se desarrolla en un entorno complejo, donde su tamaño y crecimiento no dependen solo de factores biológicos propios de la especie, sino también de la variabilidad ambiental; como los cambios climáticos; y la influencia de las actividades humanas.
+	
+	Se cuenta con datos previos de avistajes y vuelos, que ofrecen una base empírica valiosa para describir cómo ha cambiado la población a lo largo del tiempo. Sin embargo, el desafío consiste en integrar toda esta información en un modelo matemático, que pueda incorporar tanto los factores externos que actúan de manera impredecible, como también aquellos que pueden gestionarse o controlarse.
+	
+	Al construir este modelo, se busca identificar los comienzos críticos que determinan la estabilidad de la población. Esto permitirá generar herramientas analíticas que contribuyan a diseñar estrategias de conservación y manejo sostenible, reduciendo así el riesgo de que la población de ballenas se vea comprometida o entre en decadencia.
+	
+	El estudio de la dinámica poblacional cuenta con una base teórica sólida, desarrollada dentro de la biología matemática. La modelización del crecimiento, la determinación de los puntos a partir de los cuales una población puede desaparecer, y el análisis de la estabilidad, han sido ampliamente trabajados en textos como es el de Murray, que abarcan tanto los modelos matemáticos determinísticos continuos como los sistemas discretos.
+	
+	Esta base teórica se complementa con el enfoque de Mooney y Swift, quienes aportan herramientas metodológicas esenciales para enfrentar situaciones reales, incluyendo el tratamiento de la estocasticidad y el uso de simulaciones computacionales. Gracias a estos aportes, el conjunto de herramientas matemáticas necesario para formular y analizar modelos poblacionales puede considerarse bien establecido.
+	
+	Finalmente se incluirá el impacto de la actividad humana. La caza y otras actividades pueden modelarse como factores que disminuyen la población. Al aplicar modelos de explotación (como el modelo logístico), se puede estimar el rendimiento máximo sostenible. En teoría, esto implica mantener la población en equilibrio alrededor de la mitad de su capacidad de carga ($K/2$). 
+	
+	Sin embargo, el desafío actual se orienta hacia la validación empírica y la adaptación de estos modelos al contexto regional. En la Patagonia existe una trayectoria firme de estudios sobre mamíferos marinos, que utilizan censos para estimar parámetros vitales. El trabajo de Ferrari et al. sobre la dinámica de colonización de elefantes marinos, es un ejemplo claro de cómo obtener y aplicar estos parámetros en un entorno geográfico concreto. Este antecedente proporciona tanto el marco metodológico como el contexto biológico necesario para que el modelo teórico aplicado a las ballenas vaya más allá de la abstracción matemática, y se acerque a la realidad de la población que se busca estudiar.
+	
+	
+	\subsection*{Objetivos Generales y Específicos}
+	
+	\noindent Los objetivos generales de este proyecto son:
+	\begin{enumerate}
+		\item Desarrollar y analizar modelos matemáticos, que permitan describir la dinámica poblacional de las ballenas en el Golfo San Matías, incorporando la influencia de factores ambientales y de la actividad humana.
+		
+		\item Validar dichos modelos mediante la calibración con datos emíricos de avistajes y vuelos.
+		
+		\item Identificar sus estados de equilibrio y evaluar su estabilidad, para contribuir al manejo sostenible de la población.
+		
+	\end{enumerate}
+	
+	\medskip
+	
+	Los objetivos específicos son los siguientes:
+	\begin{enumerate}
+		\item Construir modelos discretos y/o continuos, que incluyan tasas de crecimiento, influenciadas por las condiciones ambientales y por parámetros biológicos propios de la población.
+		
+		\item Estimar parámetros demográficos fundamentales (fecundidad, mortalidad y capacidad de carga), utilizando la serie histórica de avistajes y vuelos.
+		
+		\item Calibrar y ajustar los modelos desarrollados, utilizando técnicas de simulación computacional.
+		
+		\item Incorporar la variabilidad ambiental mediante distribuciones de probabilidad, que permitan simular eventos catastróficos o fluctuaciones climáticas.
+		
+		\item Integrar modelos de cosecha para analizarar diferentes escenarios de intervención humana y su impacto en la población.
+		
+		\item Identificar estrategias de manejo sostenible y reduzcan el riesgo de colapso poblacional.
+	\end{enumerate}
+	
+	\subsection*{Metodología}
+	
+	El trabajo comenzará con la lectura y el estudio de textos de referencia en modelización matemática y sistemas dinámicos, principalmente los textos de Murray, Mooney y Swift, y los aportes de Ferrari para el análisis de poblaciones en la región. Esta etapa permitirá comprender cómo funcionan los modelos continuos y discretos, qué métodos se usan para estudiar su estabilidad y cómo se han aplicado estas herramientas en problemas biológicos reales.
+	
+	A partir de esta base teórica, se trabajará con ejemplos tomados de la bibliografía analizada. La idea es familiarizarse con el comportamiento de los modelos de crecimiento, la construcción de diagramas de fase y análisis cualitativo, y la interpretación biológica de las ecuaciones.
+	
+	Con la base teórica ya incorporada, se propondrá un modelo inicial que represente la dinámica  de la población. En este paso se definirá qué variables se usarán, qué parámetros son relevantes para este caso, y qué supuestos son razonables según la biología de la especie.
+	
+	Luego de formular el modelo, se realizará un análisis matemático que permitirá entender su comportamiento. Se buscarán los puntos de equilibrio, se analizará su estabilidad y se explorará qué tipo de dinámica anticipa para estos valores de los parámetros.
+	
+	En esta etapa se sumarán los datos de avistajes y vuelos realizados en el Golfo San Matías. A partir de esa información, se estimarán parámetros como fecundidad, mortalidad y capacidad de carga.
+	
+	Con los datos disponibles, se ajustarán los parámetros del modelo mediante técnicas de simulación computacionlal. Luego se ampliará el modelo para incluir elementos de incertidumbre, como cambios climáticos o eventos catastróficos. Para lograr esto, se utilizarán distribuciones de probabilidad, que permitan simular esta variabilidad de una forma realista.
+	
+	Se incorporarán modelos de cosecha, para estudiar cómo diferentes niveles de intervención humana podrían afectar a la población.
+	
+	Una vez que el modelo incluya los componentes (determinísticos, estocásticos y de manejo), se realizarán simulaciones computacionales, para analizar cómo podría evolucionar la población bajo diferentes condiciones.
+	
+	Finalmente, se compararán las predicciones del modelo con los datos empíricos y con el conocimiento biológico existente sobre la población. Esta comparación permitirá evaluar qué tan bien el modelo representa la realidad, reconociendo sus limitaciones, y detectar qué aspectos podrían mejorarse o justarse en el modelo.
+	
+	
+	\subsection*{Resultados esperados}
+	
+	Al analizar el trabajo, se espera obtener la siguiente serie de resultados:
+	\begin{enumerate}
+		\item La construcción de uno o más modelos matemáticos, dinámico; ya sea discreto o continuo; que describan de manera razonable la dinámica poblacional de las ballenas en el Golfo San Matías.
+		
+		\item La estimación de parámetros demográficos clave; como fecundidad, mortalidad y capacidad de carga; a partir de la serie histórica de avistajes y vuelos, justificando su interpretación dentro del modelo.
+		
+		\item La identificación de los puntos de equilibrio del modelo y el análisis de su estabilidad, incluyendo una descripción clara de cómo cambia el comportamiento de la población cuando se modifican los valores de los parámetros del modelo.
+		
+		\item La implementación de simulaciones computacionales, que permitan visualizar la evolución de la población bajo diferentes condiciones ambientales, niveles de variabilidad y posibles escenarios de intervanción humana.
+		
+		\item El análisis del impacto de la estocasticidad ambiental, evaluando cómo la inclusión de variaciones climáticas o eventos catástróficos, modifican el comportamiento del sistema y los umbrales de estabilidad.
+		
+		\item La incorporación de modelos de cosecha, con el fin de estudiar cómo distintos niveles de intervención humana afectan el equilibrio poblacional.
+		
+		\item Una evaluación final del modelo, comparando sus predicciones con los datos disponibles y con el conocimiento biológico existente, para determinar su validez, señalar sus límites y proponer posibles mejoras.
+		
+	\end{enumerate}
+	
+	\newpage
+	
+	\subsection*{Referencias}
+	
+	\renewcommand{\refname}{}
+	
+	\begin{thebibliography}{99}
+		\bibitem{Mooney}
+		Mooney, D.D. y Swift, R.J. (1999). \textit{A Course in Mathematical Modeling}. The Mathematical Association of America.
+		
+		\bibitem{Murray}
+		Murray, J.D. (2002). \textit{Mathematical Biology: I. An Introduction} (3ª ed.). Springer, New York.
+		
+		\bibitem{Ferrarietal} 
+		Ferrari, M.A., Campagna, C., Condit, R. y Lewis, M.N. (2013). The founding of a southern elephant seal colony. \textit{Marine Mammal Science}, 29(3), 407-423.
+		
+	\end{thebibliography}
+	
+\end{document}
